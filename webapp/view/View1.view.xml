@@ -1,0 +1,108 @@
+<mvc:View controllerName="zvendorcredit.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core">
+    <Page id="page" title="{i18n>title}">
+    <content>
+            <f:SimpleForm
+                id="Form1"
+                layout="ResponsiveGridLayout"
+                columnsL="2"
+                columnsXL="2"
+                columnsM="2"
+                editable="true"
+            >
+                <f:content>
+                    <Label
+                        design="Bold"
+                        id="CompanyCode_Label"
+                        text="Company Code"
+                        required="true"
+                    />
+                    <Input
+                        id="CompanyCode"
+                        maxLength="4"
+                        placeholder="Enter Company Code"
+                        required="true"
+                    />
+
+                    <Label
+                        design="Bold"
+                        id="AccountingDocument_Label"
+                        text="Accounting Document"
+                        required="true"
+                    />
+                    <Input
+                        id="AccountingDocumentFrom"
+                        maxLength="10"
+                        placeholder="From"
+                        required="true"
+                    />
+                    <Input
+                        id="AccountingDocumentTo"
+                        maxLength="10"
+                        placeholder="To"
+                        required="true"
+                    />
+
+                    <Label
+                        design="Bold"
+                        id="PostingDate_Label"
+                        text="Posting Date"
+                        required="true"
+                    />
+                    <DatePicker
+                        id="From_PostingDate"
+                        valueFormat="dd/MM/yyyy"
+                        displayFormat="dd/MM/yyyy"
+                    />
+                    <DatePicker
+                        id="To_PostingDate"
+                        valueFormat="dd/MM/yyyy"
+                        displayFormat="dd/MM/yyyy"
+                    />
+
+                    <Label
+                        design="Bold"
+                        id="FiscalYear_Label"
+                        text="Fiscal Year"
+                        required="true"
+                    />
+                    <DatePicker
+                        id="FiscalYear"
+                        valueFormat="yyyy"
+                        displayFormat="yyyy"
+                    />
+
+                    <Label
+                        design="Bold"
+                        id="AccountType_Label"
+                        text="Voucher Type"
+                        required="true"
+                    />
+                    <Label id="AccountType_Empty" />
+
+                    <Label
+                        design="Bold"
+                        id="Print_ButtonLabel"
+                    />
+                    <Button
+                        id="PrintButton"
+                        icon="sap-icon://print"
+                        text="Print"
+                        press="PrintFunction"
+                        width="60%"
+                        type="Emphasized"
+                    />
+
+                    <core:Title
+                        id="coret"
+                        text=""
+                    />
+                </f:content>
+            </f:SimpleForm>
+        </content>
+    </Page>
+</mvc:View>
